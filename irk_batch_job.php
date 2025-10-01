@@ -128,7 +128,7 @@ class OpenAI_BatchClient
 
 // --- Contoh penggunaan ---
 
-$apiKey = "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";
+$apiKey = "";
 $client = new OpenAI_BatchClient($apiKey);
 
 // 1. Siapkan file .jsonl berisi request-request Anda
