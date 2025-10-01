@@ -128,7 +128,12 @@ class OpenAI_BatchClient
 
 // --- Contoh penggunaan ---
 
-$apiKey = "";
+function getAPIKey(): string
+{
+    return "";
+}
+
+$apiKey = getAPIKey();
 $client = new OpenAI_BatchClient($apiKey);
 
 // 1. Siapkan file .jsonl berisi request-request Anda
@@ -196,11 +201,11 @@ foreach ($prompts as $i => $prompt) {
                 ["role" => "user", "content" => $prompt]
             ],
             "temperature" => 0.1
-            ]
-        ];
-        $lines[] = json_encode($obj);
-    }
-    
+        ]
+    ];
+    $lines[] = json_encode($obj);
+}
+
 // simpan ke file
 $tmpFile = __DIR__ . "/batch_input.jsonl";
 file_put_contents($tmpFile, implode("\n", $lines) . "\n");
