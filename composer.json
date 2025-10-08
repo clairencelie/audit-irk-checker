@@ -1,0 +1,17 @@
+{
+  "name": "clairence/irk",
+  "authors": [
+    {
+      "name": "Clairence",
+      "email": "clairencelie@gmail.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "App\\": "App/"
+    }
+  },
+  "require": {
+    "ramsey/uuid": "3.9.7"
+  }
+}
